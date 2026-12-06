@@ -4,7 +4,6 @@ MyMetadata is a free photo metadata editor for macOS and Windows. Open a photo t
 
 Free to use. No ads, no subscriptions, no paid upgrades, and no bundled offers. MyMetadata works locally on your computer. You can use every feature without an account or a photo upload.
 Features
-- Browse your photos in place. Navigate drives and folders with the built-in file tree. Open a folder again to refresh its contents and see newly added photos.
 - Inspect a photo at a glance. Select an image to see its thumbnail and metadata. Editable fields appear first. Red rows identify system and read-only fields that cannot be changed or removed.
 - Edit or remove individual fields. Double-click an editable value to change it, or select its row and choose Remove Field. Review your pending changes before clicking Save.
 - Update several photos together. Command-click on macOS or Ctrl-click on Windows to select individual photos. Shift-click selects a range. A red Multiple Photos Selected panel appears. The table shows fields from the displayed filename, and Save applies your pending edits across the selection wherever the format permits.
