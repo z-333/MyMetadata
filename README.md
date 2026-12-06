@@ -2,7 +2,7 @@
 
 MyMetadata is a free photo metadata editor for macOS and Windows. Open a photo to see what travels with it, from the photographer’s name and copyright notice to the camera model and GPS coordinates. Change one field, apply a credit to a whole shoot, or clear editable metadata before sharing your images.
 
-Free to use. No ads, no subscriptions, no paid upgrades, and no bundled offers. MyMetadata works locally on your computer. You can use every feature without an account or a photo upload.
+Free to use. No ads, no subscriptions, no paid upgrades, and no bundled offers. MyMetadata is a standalone app with no install that works locally on your computer. 
 Features
 - Inspect a photo at a glance. Select an image to see its thumbnail and metadata. Editable fields appear first. Red rows identify system and read-only fields that cannot be changed or removed.
 - Edit or remove individual fields. Double-click an editable value to change it, or select its row and choose Remove Field. Review your pending changes before clicking Save.
