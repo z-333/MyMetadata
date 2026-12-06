@@ -8,7 +8,7 @@ Features
 - Edit or remove individual fields. Double-click an editable value to change it, or select its row and choose Remove Field. Review your pending changes before clicking Save.
 - Update several photos together. Command-click on macOS or Ctrl-click on Windows to select individual photos. Shift-click selects a range. A red Multiple Photos Selected panel appears. The table shows fields from the displayed filename, and Save applies your pending edits across the selection wherever the format permits.
 - Scrub a selection or an entire folder. Zero All Editable Fields processes selected photos. The drop area also accepts folders, including their subfolders, from the file tree, Finder, or File Explorer.
-- Keep guidance close at hand. Click Help inside the app for instructions and examples.
+- Click Help inside the app for instructions and examples.
 Get started
 Platform	How to run version 2.4
 macOS 12 or later, Intel or Apple silicon	Unzip the macOS download and open MyMetadata.app.
