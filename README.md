@@ -33,3 +33,5 @@ Image formats
 MyMetadata recognizes JPEG, PNG, TIFF, WebP, AVIF, iPhone HEIC/HEIF, and Adobe DNG. The file browser also recognizes camera RAW formats including Canon CR2/CR3, Nikon NEF/NRW, Sony ARW, Fujifilm RAF, Panasonic/Lumix RW2, and Olympus ORF. Thumbnail availability and field-level editing depend on the camera and file format.
 Working with originals
 MyMetadata never deletes your selected photos. It saves metadata changes directly to the original files without making backup copies. Revert Edits discards pending changes before saving. Saved or scrubbed metadata can be impossible to recover. Use the software at your own risk and keep a backup when the original metadata matters.
+
+Use of this software is at your own risk. The developer is not responsible for any loss of data and / or misuse of this application.
